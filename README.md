@@ -1,7 +1,7 @@
-# Vite React Node Typescript Monorepo Template
+# Vite React Node TypeScript Monorepo Template
 
 ## Summary
-This repo encapsulates a full stack, Typescript based web application monorepo starter template that is simple and lightweight, but includes a number of sensible defaults that make it easy to take into production. The frontend is in React and the backend is in node/express. Vite/Vitest is used to run, test and package both frontend and backend projects. 
+This repo encapsulates a full stack, TypeScript based web application monorepo starter template that is simple and lightweight, but includes a number of sensible defaults that make it easy to take into production. The frontend is in React and the backend is in node/express. Vite/Vitest is used to run, test and package both frontend and backend projects. 
 
 ## Motivations
 
@@ -18,6 +18,16 @@ With the rise of take-home assignments and 'use your own environment' interviews
 Uses NPM workspaces to manage the monorepo. Monorepos allow for simpler code reuse.
 
 ## Project Structure
+
+```
+vite-react-node-ts-template/
+├── packages/
+│ ├── backend/ # Express + TypeScript backend
+│ └── frontend/ # React + TypeScript frontend 
+├── package.json # Root workspace config
+├── LICENSE
+└── README.md
+```
 
 This template uses an npm workspaces–based monorepo. Both the frontend and backend live under the `packages` directory:
 
